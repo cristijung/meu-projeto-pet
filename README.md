@@ -30,6 +30,8 @@ Adicionar um pet no formulário do Next.js, ver a lista atualizar em tempo real 
 
 ---
 # Começando ...
+- Ver .gitignore
+- Ver pet.controller
 
 # 🛠️ Passo 1: Preparando a Raiz do Projeto (Monorepo)
 O primeiro passo é criar a pasta principal que vai conter as duas aplicações e configurar os Workspaces.
