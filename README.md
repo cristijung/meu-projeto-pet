@@ -170,7 +170,7 @@ npx create-next-app@latest frontend --git=false
 - App Router? Yes
 - Customize default import alias (@/*)? No
 
-🌐 Passo 5: Conectando Tudo e Criando a Tela
+# 🌐 Passo 5: Conectando Tudo e Criando a Tela
 Vamos criar a interface que lista e adiciona os pets.
 
 1. Abra o arquivo frontend/app/page.tsx e substitua todo o conteúdo por este componente interativo (Client Component):
@@ -318,7 +318,7 @@ useEffect(() => {
 }
 ```
 
-🚀 Passo 6: O Grande Teste (Rodando Tudo Junto)
+# 🚀 Passo 6: O Grande Teste (Rodando Tudo Junto)
 Agora vem a mágica da automação que configuramos no package.json da raiz.
 
 1. Certifique-se de estar na raiz do projeto (monorepo-pets):
@@ -326,5 +326,5 @@ Agora vem a mágica da automação que configuramos no package.json da raiz.
 
 <br/>
 O concurrently vai abrir as duas aplicações ao mesmo tempo no seu terminal.
-- O NestJS estará rodando em http://localhost:3001
-- O Next.js estará rodando em http://localhost:3000
+1. O NestJS estará rodando em https://localhost:3001 <br/>
+2. O Next.js estará rodando em https://localhost:3000
